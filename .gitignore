@@ -1,0 +1,4 @@
+# Build outputs and release archives (published as GitHub Release assets)
+*.zip
+out/
+__pycache__/
